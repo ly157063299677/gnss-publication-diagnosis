@@ -1,0 +1,26 @@
+{
+  "current_only": {
+    "consistent": {
+      "M0": 0,
+      "M1": 0,
+      "n": 256
+    },
+    "discrepant": {
+      "M0": 256,
+      "M1": 256,
+      "n": 256
+    }
+  },
+  "mixed": {
+    "consistent": {
+      "M0": 94,
+      "M1": 0,
+      "n": 304
+    },
+    "discrepant": {
+      "M0": 208,
+      "M1": 208,
+      "n": 208
+    }
+  }
+}

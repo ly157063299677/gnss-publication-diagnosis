@@ -1,0 +1,5 @@
+[
+  {"case":"repeat","truth":["agree","agree"],"order_comparison":["agree","differ"],"linked_comparison":["agree","agree"],"second_source_candidates":["p17"]},
+  {"case":"source_missing","truth":["agree","agree"],"order_comparison":["agree","differ"],"linked_comparison":["agree","inconclusive"],"second_source_candidates":["p17","p18"]},
+  {"case":"altered_repeat","truth":["agree","differ"],"order_comparison":["agree","agree"],"linked_comparison":["agree","differ"],"second_source_candidates":["p17"]}
+]

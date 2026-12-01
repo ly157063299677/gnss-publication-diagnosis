@@ -1,0 +1,16 @@
+{
+  "full": {
+    "at_least_one": 295,
+    "exact": 295,
+    "nonempty_truth_windows": 295,
+    "original_L4_nodes_with_insufficient_phase_evidence": 0,
+    "windows_losing_a_previously_reported_point": 0
+  },
+  "loss": {
+    "at_least_one": 195,
+    "exact": 177,
+    "nonempty_truth_windows": 295,
+    "original_L4_nodes_with_insufficient_phase_evidence": 68,
+    "windows_losing_a_previously_reported_point": 62
+  }
+}

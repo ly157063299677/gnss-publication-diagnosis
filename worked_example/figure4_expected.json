@@ -1,0 +1,6 @@
+[
+  {"case":"S3","v_ref":0,"v_target":1,"y_ref":0,"y_target":1,"y_local":1,"outcome":"consistent_with_upstream_propagation"},
+  {"case":"S4","v_ref":0,"v_target":0,"y_ref":0,"y_target":1,"y_local":0,"outcome":"persistent_discrepancy"},
+  {"case":"S5","v_ref":0,"v_target":1,"y_ref":0,"y_target":0,"y_local":null,"outcome":"no_output_discrepancy"},
+  {"case":"S3-gap","v_ref":0,"v_target":1,"y_ref":0,"y_target":1,"y_local":null,"outcome":"inconclusive_missing_state"}
+]

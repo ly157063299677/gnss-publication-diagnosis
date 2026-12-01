@@ -1,0 +1,12 @@
+{
+  "description": "Illustrative one-bit publication and one-bit stateful encoder; not an avionics code or measured receiver trace.",
+  "published_reference": 0,
+  "reference_inverts": false,
+  "reset_state": 0,
+  "cases": [
+    {"id":"S3","change_state":true,"target_inverts":false,"restore_available":true},
+    {"id":"S4","change_state":false,"target_inverts":true,"restore_available":true},
+    {"id":"S5","change_state":true,"target_inverts":true,"restore_available":true},
+    {"id":"S3-gap","change_state":true,"target_inverts":false,"restore_available":false}
+  ]
+}

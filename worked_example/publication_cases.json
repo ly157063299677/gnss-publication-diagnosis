@@ -1,0 +1,10 @@
+{
+  "reference_publications": [{"id":"p17","value":0},{"id":"p18","value":1}],
+  "target_occurrences": [{"id":"n","source":"p17"},{"id":"n+1","source":"p17"}],
+  "scope": "Check the content of the two captured occurrences only; no requirement to send p18 by this window is assumed.",
+  "cases": [
+    {"id":"repeat","second_value":0,"expose_second_source":true},
+    {"id":"source_missing","second_value":0,"expose_second_source":false},
+    {"id":"altered_repeat","second_value":1,"expose_second_source":true}
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "distinct_send_positions": 384,
+  "draws": 64,
+  "rates": {
+    "0.0": {
+      "drawn_false_negative_windows": {
+        "max": 0,
+        "mean": 0,
+        "median": 0.0,
+        "min": 0
+      },
+      "drawn_false_positive_windows": {
+        "max": 0,
+        "mean": 0,
+        "median": 0.0,
+        "min": 0
+      },
+      "exact_expected_false_negative_windows": 0.0,
+      "exact_expected_false_positive_windows": 0.0,
+      "exact_false_negative_rate_percent": 0.0,
+      "exact_false_positive_rate_percent": 0.0
+    },
+    "0.01": {
+      "drawn_false_negative_windows": {
+        "max": 4,
+        "mean": 0.59375,
+        "median": 0.0,
+        "min": 0
+      },
+      "drawn_false_positive_windows": {
+        "max": 8,
+        "mean": 2,
+        "median": 2.0,
+        "min": 0
+      },
+      "exact_expected_false_negative_windows": 0.6588,
+      "exact_expected_false_positive_windows": 2.118,
+      "exact_false_negative_rate_percent": 0.316731,
+      "exact_false_positive_rate_percent": 0.696711
+    },
+    "0.05": {
+      "drawn_false_negative_windows": {
+        "max": 10,
+        "mean": 3.59375,
+        "median": 3.0,
+        "min": 0
+      },
+      "drawn_false_positive_windows": {
+        "max": 26,
+        "mean": 11.6875,
+        "median": 12.0,
+        "min": 2
+      },
+      "exact_expected_false_negative_windows": 3.27,
+      "exact_expected_false_positive_windows": 10.55,
+      "exact_false_negative_rate_percent": 1.572115,
+      "exact_false_positive_rate_percent": 3.470395
+    },
+    "0.1": {
+      "drawn_false_negative_windows": {
+        "max": 14,
+        "mean": 6.625,
+        "median": 7.0,
+        "min": 0
+      },
+      "drawn_false_positive_windows": {
+        "max": 40,
+        "mean": 22.84375,
+        "median": 22.0,
+        "min": 6
+      },
+      "exact_expected_false_negative_windows": 6.48,
+      "exact_expected_false_positive_windows": 21.0,
+      "exact_false_negative_rate_percent": 3.115385,
+      "exact_false_positive_rate_percent": 6.907895
+    }
+  },
+  "scope": "Fixed complete mixed-schedule histories; wrong-ID stress, no missing IDs or phases.",
+  "sensitive_positions": 88,
+  "tested_rule": "Strict M1, trusting the presented identifier; field-level decisions only.",
+  "window_consistent": 304,
+  "window_positive": 208
+}

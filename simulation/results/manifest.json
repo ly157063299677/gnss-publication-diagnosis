@@ -1,0 +1,31 @@
+{
+  "epochs": 32,
+  "event_rows": 3072,
+  "evidence": [
+    "full",
+    "loss"
+  ],
+  "histories": 128,
+  "history_rows": 4096,
+  "loss": {
+    "source_reference_probability": 0.35,
+    "state_snapshot_probability": 0.4
+  },
+  "master_seed": 731291,
+  "publication_rows": 2048,
+  "scenario_rows": 1024,
+  "scheduling": {
+    "previous_publication_probability": 0.3,
+    "toggle_probability": 0.2
+  },
+  "script_sha256": "659ba18f2687d3d2c3347201aedf782bec2598ad328e4fc3b81e696677c2a1bd",
+  "seed_stride": 1009,
+  "stdlib_only": true,
+  "variants": [
+    "S1",
+    "S3",
+    "S4",
+    "S5"
+  ],
+  "window": 3
+}

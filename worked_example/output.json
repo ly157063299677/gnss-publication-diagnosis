@@ -1,0 +1,58 @@
+{
+  "partial_trace": {
+    "confirmed_first": [
+      "A2",
+      "B2"
+    ],
+    "known_discrepant_descendants": {
+      "A2": [
+        "A4"
+      ],
+      "B2": [
+        "B3"
+      ]
+    },
+    "candidate_path_from_last_verified_boundary": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ]
+  },
+  "complete_alternatives": [
+    {
+      "assignment": {
+        "C2": 0
+      },
+      "first": [
+        "A2",
+        "B2",
+        "C4"
+      ]
+    },
+    {
+      "assignment": {
+        "C2": 1
+      },
+      "first": [
+        "A2",
+        "B2",
+        "C2"
+      ]
+    }
+  ],
+  "first_in_every_completion": [
+    "A2",
+    "B2"
+  ],
+  "first_in_some_completion": [
+    "A2",
+    "B2",
+    "C2",
+    "C4"
+  ],
+  "possible_but_not_confirmed": [
+    "C2",
+    "C4"
+  ]
+}

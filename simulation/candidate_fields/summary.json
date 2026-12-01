@@ -1,0 +1,128 @@
+{
+  "distinct_missing_history_epoch_pairs": 136,
+  "estimand": "field-value disagreement only; never infers a hidden source, localizes a field or triggers replay",
+  "masked_strict_to_candidate": {
+    "consistent": {
+      "consistent": 84,
+      "discrepant": 0,
+      "inconclusive": 0
+    },
+    "discrepant": {
+      "consistent": 0,
+      "discrepant": 150,
+      "inconclusive": 0
+    },
+    "inconclusive": {
+      "consistent": 144,
+      "discrepant": 40,
+      "inconclusive": 94
+    }
+  },
+  "missing_source_event_rows": {
+    "consistent": 356,
+    "discrepant": 64,
+    "inconclusive": 124
+  },
+  "window_counts": {
+    "full": {
+      "candidate_field": {
+        "consistent": {
+          "consistent": 304,
+          "discrepant": 0,
+          "inconclusive": 0
+        },
+        "discrepant": {
+          "consistent": 0,
+          "discrepant": 208,
+          "inconclusive": 0
+        }
+      },
+      "fixed_current": {
+        "consistent": {
+          "consistent": 210,
+          "discrepant": 94,
+          "inconclusive": 0
+        },
+        "discrepant": {
+          "consistent": 0,
+          "discrepant": 208,
+          "inconclusive": 0
+        }
+      },
+      "fixed_previous": {
+        "consistent": {
+          "consistent": 198,
+          "discrepant": 106,
+          "inconclusive": 0
+        },
+        "discrepant": {
+          "consistent": 60,
+          "discrepant": 148,
+          "inconclusive": 0
+        }
+      },
+      "strict_link": {
+        "consistent": {
+          "consistent": 304,
+          "discrepant": 0,
+          "inconclusive": 0
+        },
+        "discrepant": {
+          "consistent": 0,
+          "discrepant": 208,
+          "inconclusive": 0
+        }
+      }
+    },
+    "loss": {
+      "candidate_field": {
+        "consistent": {
+          "consistent": 228,
+          "discrepant": 0,
+          "inconclusive": 76
+        },
+        "discrepant": {
+          "consistent": 0,
+          "discrepant": 190,
+          "inconclusive": 18
+        }
+      },
+      "fixed_current": {
+        "consistent": {
+          "consistent": 210,
+          "discrepant": 94,
+          "inconclusive": 0
+        },
+        "discrepant": {
+          "consistent": 0,
+          "discrepant": 208,
+          "inconclusive": 0
+        }
+      },
+      "fixed_previous": {
+        "consistent": {
+          "consistent": 198,
+          "discrepant": 106,
+          "inconclusive": 0
+        },
+        "discrepant": {
+          "consistent": 60,
+          "discrepant": 148,
+          "inconclusive": 0
+        }
+      },
+      "strict_link": {
+        "consistent": {
+          "consistent": 84,
+          "discrepant": 0,
+          "inconclusive": 220
+        },
+        "discrepant": {
+          "consistent": 0,
+          "discrepant": 150,
+          "inconclusive": 58
+        }
+      }
+    }
+  }
+}

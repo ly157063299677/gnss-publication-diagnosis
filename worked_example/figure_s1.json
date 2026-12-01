@@ -1,0 +1,18 @@
+{
+  "example": "Supplementary Figure S1: three independent branches",
+  "boundary": "R0",
+  "nodes": [
+    {"id":"R0","parents":[],"decision":0},
+    {"id":"A1","parents":["R0"],"decision":0},
+    {"id":"A2","parents":["A1"],"decision":1},
+    {"id":"A3","parents":["A2"],"decision":0},
+    {"id":"A4","parents":["A3"],"decision":1},
+    {"id":"B1","parents":["R0"],"decision":0},
+    {"id":"B2","parents":["B1"],"decision":1},
+    {"id":"B3","parents":["B2"],"decision":1},
+    {"id":"C1","parents":["R0"],"decision":0},
+    {"id":"C2","parents":["C1"],"decision":null},
+    {"id":"C3","parents":["C2"],"decision":0},
+    {"id":"C4","parents":["C3"],"decision":1}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "transition_enriched": {
+    "histories": 64,
+    "positional_false_positives": 76,
+    "verified_consistent_windows": 160,
+    "windows": 256
+  },
+  "uniform_onset": {
+    "histories": 64,
+    "positional_false_positives": 18,
+    "verified_consistent_windows": 144,
+    "windows": 256
+  }
+}

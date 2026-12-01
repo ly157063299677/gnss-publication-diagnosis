@@ -1,0 +1,19 @@
+{
+  "contrasts": {
+    "detection_M1_full_minus_loss": {
+      "estimate": 27.884615384615383,
+      "high": 36.89320388349515,
+      "low": 19.78794642857143
+    },
+    "false_positive_M0_minus_M1_full": {
+      "estimate": 30.92105263157895,
+      "high": 39.743589743589745,
+      "low": 22.141009852216747
+    }
+  },
+  "interval": "95% percentile; linear interpolation; percentage points",
+  "replicates": 4000,
+  "seed": 300419,
+  "strata": "trigger scheduling, history ID parity",
+  "unit": "input history"
+}
