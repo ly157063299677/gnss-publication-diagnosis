@@ -1,0 +1,6 @@
+Rule and records,Tx detected,Tx false alarms,Tx U,Windows detected,Window false alarms,Window U
+"M0, either view",264/268,120/1268,0,208/208,94/304,0
+"M1, complete",268/268,0/1268,0,208/208,0/304,0
+"M1, masked",180/268,0/1268,544,150/208,0/304,278
+"Candidates, masked",244/268,0/1268,124,190/208,0/304,94
+"Last lag, masked",266/268,58/1268,0,208/208,44/304,0

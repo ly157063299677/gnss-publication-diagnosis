@@ -1,0 +1,7 @@
+Endpoint,Unit,Full,Masked,Cohort or interpretation
+"Exact, base",Window,295/295,234/295,Exact set under the shared-phase assumption
+"Any, base",Window,295/295,249/295,At least one point under the base rule
+"Exact, phase checked",Window,295/295,177/295,L4 assignment requires observed phase agreement
+"Any, phase checked",Window,295/295,195/295,At least one point under the stricter rule
+Replay eligible,Send,268/268,92/268,All truly discrepant transmissions
+Matches / persists,Send,68 / 200,29 / 63,Two outcomes among eligible replays

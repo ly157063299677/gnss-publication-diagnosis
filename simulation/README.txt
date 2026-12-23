@@ -43,3 +43,5 @@ schedule_sensitivity.csv  Matched window decisions with the original schedule an
 schedule_sensitivity.json Positive-report counts for M0 and M1 by each schedule's own oracle class. The current-only control keeps the draws, input, onset, phase and variants fixed, then recalculates truth under the new schedule.
 
 The five check_*.py scripts read these same records. Their commands and output columns are described in README_candidate_fields.txt, README_phase_and_onset.txt, README_mask_draws.txt and README_link_integrity.txt.
+
+For the depth, retention, phase, visibility and source-selection comparisons in Sections S8 and S9, see revision/README.md. The repository root command also regenerates Tables 5 and 6 and Tables S4 through S8.

@@ -1,0 +1,6 @@
+Trace,Source rule,Exact sets /295,Missing a point /295,Extra point /512,Extra point in empty sets /217
+Complete,Epoch,249,4,93,51
+Complete,Strict,295,0,0,0
+Masked,Epoch,191,87,51,28
+Masked,Fallback,201,87,20,13
+Masked,Strict,177,118,0,0

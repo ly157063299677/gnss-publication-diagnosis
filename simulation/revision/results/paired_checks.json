@@ -1,0 +1,29 @@
+{
+  "windows": 512,
+  "transmissions": 1536,
+  "M0": {
+    "consistent_windows": 304,
+    "false_positive_windows": 94,
+    "false_alarm_transmissions": 120,
+    "false_alarms_in_consistent_windows": 98,
+    "false_alarms_in_discrepant_windows": 22,
+    "missed_transmissions": 4,
+    "second_misses_after_first_detection": 4
+  },
+  "masked_localization": {
+    "nonempty_oracle_windows": 295,
+    "empty_oracle_windows": 217,
+    "exact_on_nonempty": {
+      "both": 170,
+      "fallback_only": 31,
+      "strict_only": 7,
+      "neither": 87
+    },
+    "strict_exact": 177,
+    "fallback_exact": 201,
+    "net_gain": 24,
+    "fallback_windows_with_extra_points": 20,
+    "extra_in_empty_oracle_windows": 13,
+    "extra_in_nonempty_oracle_windows": 7
+  }
+}
